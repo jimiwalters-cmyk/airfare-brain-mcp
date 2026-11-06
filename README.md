@@ -14,7 +14,7 @@ Free. No API key. No login. Read-only.
 https://airfarebrain.com/mcp
 ```
 
-Listed in the official [MCP Registry](https://registry.modelcontextprotocol.io) as `com.airfarebrain/airfare-brain`.
+Listed in the official [MCP Registry](https://registry.modelcontextprotocol.io) as `com.airfarebrain/airfare-brain`, in [ChatGPT's plugin directory](https://chatgpt.com/plugins/plugin_asdk_app_6adfd901c7208191aec5d7e27f5112d0) and in Claude's connector directory.
 Website: [airfarebrain.com](https://airfarebrain.com) · Fee data: [airfarebrain.com/fees](https://airfarebrain.com/fees/) ·
 For AI: [llms.txt](https://airfarebrain.com/llms.txt)
 
@@ -79,7 +79,8 @@ Or add the server directly: `claude mcp add --transport http airfare-brain https
 <details>
 <summary><strong>ChatGPT</strong></summary>
 
-Settings → Apps & Connectors → Advanced → Developer mode → Create → MCP server URL
+Add the [Airfare Brain plugin](https://chatgpt.com/plugins/plugin_asdk_app_6adfd901c7208191aec5d7e27f5112d0) from
+ChatGPT's plugin directory. Or: Settings → Apps & Connectors → Advanced → Developer mode → Create → MCP server URL
 `https://airfarebrain.com/mcp`, authentication: none.
 </details>
 

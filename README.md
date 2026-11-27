@@ -79,9 +79,8 @@ Or add the server directly: `claude mcp add --transport http airfare-brain https
 <details>
 <summary><strong>ChatGPT</strong></summary>
 
-Add the [Airfare Brain plugin](https://chatgpt.com/plugins/plugin_asdk_app_6adfd901c7208191aec5d7e27f5112d0) from
-ChatGPT's plugin directory. Or: Settings → Apps & Connectors → Advanced → Developer mode → Create → MCP server URL
-`https://airfarebrain.com/mcp`, authentication: none.
+Airfare Brain is an approved ChatGPT app - nothing to set up.
+[Install it from ChatGPT's plugin directory](https://chatgpt.com/plugins/plugin_asdk_app_6adfd901c7208191aec5d7e27f5112d0).
 </details>
 
 <details>

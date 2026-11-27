@@ -1,7 +1,7 @@
 {
   "name": "airfare-brain",
   "displayName": "Airfare Brain",
-  "version": "1.0.5",
+  "version": "1.0.6",
   "description": "The true cost of a flight once the extras are added: bags, seats, priority, check-in and payment fees on 29 airlines in Europe and North America, from each airline's own price pages, every figure dated and sourced. Connects to Airfare Brain's hosted remote MCP server (https://airfarebrain.com/mcp). Read-only, no account, no sign-in.",
   "author": {
     "name": "Airfare Brain",

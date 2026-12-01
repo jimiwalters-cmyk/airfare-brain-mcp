@@ -6,6 +6,9 @@
 airlines (Ryanair, easyJet, Wizz Air, Jet2, British Airways, Lufthansa, KLM, Air France, Iberia, Turkish, Finnair, SAS, Swiss, Austrian, Delta, United, Southwest, JetBlue and more), each price taken from the
 airline's own pages, with the source and the date it was checked.
 
+It can also **search live flights** (fares from Kiwi.com, fetched per request, never stored) and rank them by the
+true cost once your bags are added.
+
 Free. No API key. No login. Read-only.
 
 **MCP endpoint (streamable HTTP):**
@@ -29,11 +32,15 @@ source and date, and answers with the numbers, so an assistant can say what a fl
 
 | Tool | What it answers |
 |---|---|
-| `get_capabilities` | What is covered, how fees are researched and dated, what it does not do (no live fares, no booking) |
+| `get_capabilities` | What is covered, how fees are researched and dated, what it does not do (no booking inside the chat) |
 | `list_airlines` | Every airline with a fee table: name, IATA code, the date its fees were checked, its page |
 | `airline_fees` | One airline's extras (bags, seats, priority, check-in, changes, payment): price range, when bought (at booking / later / at the airport), source URL, date checked |
 | `true_cost` | Fare + the extras the person chooses, for the whole party and each flight, with what it costs if added later or at the airport |
 | `trip_at_airport` | The whole trip into one airport: the flight's extras on an airline AND what car hire there really costs (Car Rental Brain's measured median per day), dated and linked |
+| `search_flights_true_cost` | **Live** flights for a route and dates (fares from Kiwi.com, fetched per request, not stored) with the bags, seat and priority the person wants added from the fee tables, cheapest true cost first, each with a Book link to Kiwi.com and Kiwi's own checkout fee shown separately |
+
+In clients that support MCP Apps (Claude, ChatGPT), `true_cost` and `search_flights_true_cost` answers also show as cards in the chat.
+`airline_fees`, `search_flights_true_cost` and `get_capabilities` answer briefly by default; pass `detail: "full"` for every field and note.
 
 Ranges are shown exactly as the airline publishes them. A fee the airline does not publish is said to be unknown,
 never counted as free. Figures from a third party (only where the airline publishes none) are labelled "reported".
@@ -46,6 +53,7 @@ never counted as free. Figures from a third party (only where the airline publis
 - "How much more is a bag at the airport than online on Wizz Air?"
 - "Does British Airways' Basic fare include a cabin bag?"
 - "Flying Ryanair into Malaga for a week with a 20kg bag and a hire car: what will it all cost?"
+- "Find flights from Dublin to Faro on 20 January, back the 27th, for two with a 20kg bag each."
 
 ## Connect
 
@@ -122,7 +130,7 @@ The same data as web pages, one per airline (checked bag, cabin bag, seats, with
 
 [Aer Lingus](https://airfarebrain.com/aer-lingus/) · [Air Canada](https://airfarebrain.com/air-canada/) · [Air France](https://airfarebrain.com/air-france/) · [Alaska Airlines](https://airfarebrain.com/alaska-airlines/) · [American Airlines](https://airfarebrain.com/american-airlines/) · [Austrian Airlines](https://airfarebrain.com/austrian-airlines/) · [British Airways](https://airfarebrain.com/british-airways/) · [Delta Air Lines](https://airfarebrain.com/delta-air-lines/) · [easyJet](https://airfarebrain.com/easyjet/) · [Eurowings](https://airfarebrain.com/eurowings/) · [Finnair](https://airfarebrain.com/finnair/) · [Frontier Airlines](https://airfarebrain.com/frontier-airlines/) · [Iberia](https://airfarebrain.com/iberia/) · [Jet2](https://airfarebrain.com/jet2/) · [JetBlue](https://airfarebrain.com/jetblue/) · [KLM](https://airfarebrain.com/klm/) · [Lufthansa](https://airfarebrain.com/lufthansa/) · [Norwegian](https://airfarebrain.com/norwegian/) · [Pegasus](https://airfarebrain.com/pegasus/) · [Ryanair](https://airfarebrain.com/ryanair/) · [SAS](https://airfarebrain.com/sas/) · [Southwest Airlines](https://airfarebrain.com/southwest-airlines/) · [Swiss](https://airfarebrain.com/swiss/) · [TAP Air Portugal](https://airfarebrain.com/tap-air-portugal/) · [Transavia](https://airfarebrain.com/transavia/) · [Turkish Airlines](https://airfarebrain.com/turkish-airlines/) · [United Airlines](https://airfarebrain.com/united-airlines/) · [Virgin Atlantic](https://airfarebrain.com/virgin-atlantic/) · [Volotea](https://airfarebrain.com/volotea/) · [Vueling](https://airfarebrain.com/vueling/) · [WestJet](https://airfarebrain.com/westjet/) · [Wizz Air](https://airfarebrain.com/wizz-air/)
 
-Compare all airlines: [checked bags](https://airfarebrain.com/compare/checked-bag-prices/) · [cabin bags](https://airfarebrain.com/compare/cabin-bag-prices/) · [seats](https://airfarebrain.com/compare/seat-prices/). Booking through Kiwi.com: [what it adds to bag prices](https://airfarebrain.com/booking-site-bag-fees/). Flights into [124 airports](https://airfarebrain.com/airports/) with the true cost and car hire there.
+Compare all airlines: [checked bags](https://airfarebrain.com/compare/checked-bag-prices/) · [cabin bags](https://airfarebrain.com/compare/cabin-bag-prices/) · [seats](https://airfarebrain.com/compare/seat-prices/). Booking through Kiwi.com: [what it adds to bag prices](https://airfarebrain.com/booking-site-bag-fees/). Flights into [181 airports](https://airfarebrain.com/airports/) with the true cost and car hire there.
 <!-- fee-pages:end -->
 
 ## Sister tool
@@ -132,9 +140,9 @@ For car hire at the airport you land at: [Car Rental Brain](https://github.com/j
 
 ## Affiliate disclosure
 
-The MCP tools return fee data only, with no booking links. The airfarebrain.com website's flight search links to
-Kiwi.com through its affiliate programme, and Airfare Brain may earn a small commission at no cost to the person
-booking.
+The fee tools return fee data only, with no booking links. The live search (`search_flights_true_cost`) and the
+airfarebrain.com website's flight search link to Kiwi.com through its affiliate programme (Travelpayouts), and Airfare
+Brain may earn a small commission at no cost to the person booking.
 
 ## Privacy
 

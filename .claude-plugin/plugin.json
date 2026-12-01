@@ -1,8 +1,8 @@
 {
   "name": "airfare-brain",
   "displayName": "Airfare Brain",
-  "version": "1.0.7",
-  "description": "The true cost of a flight once the extras are added: bags, seats, priority, check-in and payment fees on 32 airlines in Europe and North America, from each airline's own price pages, every figure dated and sourced, plus live fares (from Kiwi.com) with your bags added and a Book link to Kiwi.com (affiliate). Connects to Airfare Brain's hosted remote MCP server (https://airfarebrain.com/mcp). Read-only, no account, no sign-in.",
+  "version": "1.0.8",
+  "description": "The true cost of a flight once the extras are added: bags, seats, priority, check-in and payment fees on 47 airlines in Europe and North America, from each airline's own price pages, every figure dated and sourced, plus live fares (from Kiwi.com) with your bags added and a Book link to Kiwi.com (affiliate). Connects to Airfare Brain's hosted remote MCP server (https://airfarebrain.com/mcp). Read-only, no account, no sign-in.",
   "author": {
     "name": "Airfare Brain",
     "email": "hello@airfarebrain.com",

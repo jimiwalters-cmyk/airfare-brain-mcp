@@ -9,7 +9,7 @@
   "plugins": [
     {
       "name": "airfare-brain",
-      "description": "True cost of a flight on 32 airlines: bags, seats, priority and fees from each airline's own pages, dated and sourced, plus live fares with your bags added. Read-only remote MCP server, no sign-in.",
+      "description": "True cost of a flight on 47 airlines: bags, seats, priority and fees from each airline's own pages, dated and sourced, plus live fares with your bags added. Read-only remote MCP server, no sign-in.",
       "author": { "name": "Airfare Brain" },
       "category": "travel",
       "source": "./",

@@ -6,8 +6,8 @@
 airlines (Ryanair, easyJet, Wizz Air, Jet2, TUI, British Airways, Lufthansa, KLM, Air France, Iberia, Turkish, Emirates, Qatar, Singapore Airlines, Icelandair, Delta, United, Southwest, Air Canada and more), each price taken from the
 airline's own pages, with the source and the date it was checked.
 
-It can also **search live flights** (fares from Kiwi.com, fetched per request, never stored) and rank them by the
-true cost once your bags are added.
+Found a fare anywhere? Give it to `true_cost` and it adds the bags, seats and other extras you want, for the whole party
+and both flights.
 
 Free. No API key. No login. Read-only.
 
@@ -37,10 +37,9 @@ source and date, and answers with the numbers, so an assistant can say what a fl
 | `airline_fees` | One airline's extras (bags, seats, priority, check-in, changes, payment): price range, when bought (at booking / later / at the airport), source URL, date checked |
 | `true_cost` | Fare + the extras the person chooses, for the whole party and each flight, with what it costs if added later or at the airport |
 | `trip_at_airport` | The whole trip into one airport: the flight's extras on an airline AND what car hire there really costs (Car Rental Brain's measured median per day), dated and linked |
-| `search_flights_true_cost` | **Live** flights for a route and dates (fares from Kiwi.com, fetched per request, not stored) with the bags, seat and priority the person wants added from the fee tables, cheapest true cost first, each with a Book link to Kiwi.com and Kiwi's own checkout fee shown separately |
 
-In clients that support MCP Apps (Claude, ChatGPT), `true_cost` and `search_flights_true_cost` answers also show as cards in the chat.
-`airline_fees`, `search_flights_true_cost` and `get_capabilities` answer briefly by default; pass `detail: "full"` for every field and note.
+In clients that support MCP Apps (Claude, ChatGPT), `true_cost` answers also show as a card in the chat.
+`airline_fees` and `get_capabilities` answer briefly by default; pass `detail: "full"` for every field and note.
 `true_cost`, `trip_at_airport` and `airline_fees` answer in EUR, GBP, USD or CAD (prices the airline publishes in another
 currency are converted at the ECB rate and marked ≈).
 
@@ -142,9 +141,9 @@ For car hire at the airport you land at: [Car Rental Brain](https://github.com/j
 
 ## Affiliate disclosure
 
-The fee tools return fee data only, with no booking links. The live search (`search_flights_true_cost`) and the
-airfarebrain.com website's flight search link to Kiwi.com through its affiliate programme (Travelpayouts), and Airfare
-Brain may earn a small commission at no cost to the person booking.
+The tools return fee data only, with no booking links. (Until 3 December 2026 a live flight search linked to Kiwi.com
+through its affiliate programme; it has been switched off.) Some airfarebrain.com pages may carry affiliate links, and
+Airfare Brain may earn a small commission at no cost to the person booking.
 
 ## Privacy
 

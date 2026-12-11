@@ -1,4 +1,4 @@
-<p align="center"><img src="logo.png" width="96" alt="Airfare Brain"></p>
+<p align="center"><img src="https://airfarebrain.com/brand/icon-512.png" width="96" alt="Airfare Brain"></p>
 
 # Airfare Brain MCP server
 

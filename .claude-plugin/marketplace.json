@@ -12,7 +12,7 @@
       "description": "True cost of a flight on 47 airlines: bags, seats, priority and fees from each airline's own pages, dated and sourced, added to any fare you found. Read-only remote MCP server, no sign-in.",
       "author": { "name": "Airfare Brain" },
       "category": "travel",
-      "source": "./",
+      "source": "./plugin",
       "homepage": "https://airfarebrain.com/"
     }
   ]

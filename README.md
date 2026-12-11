@@ -54,7 +54,7 @@ never counted as free. Figures from a third party (only where the airline publis
 - "How much more is a bag at the airport than online on Wizz Air?"
 - "Does British Airways' Basic fare include a cabin bag?"
 - "Flying Ryanair into Malaga for a week with a 20kg bag and a hire car: what will it all cost?"
-- "Find flights from Dublin to Faro on 20 January, back the 27th, for two with a 20kg bag each."
+- "What does a seat together cost for a family of four on Jet2, Dublin to Faro and back?"
 
 ## Connect
 
